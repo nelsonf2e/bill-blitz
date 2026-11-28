@@ -19,5 +19,5 @@ A versatile billing app that enables users to quickly create professional invoic
    - and other tools responsible for the cool workflow
 
 ### *Live Preview Link*
-https://bill-blitz-nelsonleone.vercel.app/
+[https://bill-blitz-nelsonleone.vercel.app/](https://bill-blitz-nelsonf2e.vercel.app/)
 
